@@ -1,4 +1,4 @@
-> Arguments: `appID` - your app's appID\
+> Arguments: `appID`:`String` - your app's appID\
 > Returns: `Promise` representing completion of API setup tasks
 
 `API.init()` is the function every System app uses to prepare the API for use. It is an essential function and should be used before calling any other API methods. You should typically call this method in the first line of your app's script.
