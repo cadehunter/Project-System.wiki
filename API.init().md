@@ -27,4 +27,4 @@ Either call `.then()` on the returned `Promise` immediately, and perform your UI
         API.appLifecycle.appContentReady("My Lovely App");
     });
 
-Due to the nature of promises and the .then() method, this setup also works.
+Due to the nature of promises and the `.then()` method, this setup also works.
