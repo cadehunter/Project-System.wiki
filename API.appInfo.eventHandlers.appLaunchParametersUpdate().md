@@ -1,6 +1,6 @@
 > App-assignable method called when your app receives new launch parameters
 
-If you app's launch parameters are updated after your app launches (for instance, if the user attempts to open your app with different launch parameters while your app is already open), the API will automatically call `API.appInfo.eventHandlers.appLaunchParametersUpdate()`.
+If your app's launch parameters are updated after your app launches (for instance, if the user attempts to open your app with different launch parameters while your app is already open), the API will automatically call `API.appInfo.eventHandlers.appLaunchParametersUpdate()`.
 
 In your app's code, you should assign a launch parameter handling function to this property. You should typically assign this function in your resolution handler for `API.init()`.
 
