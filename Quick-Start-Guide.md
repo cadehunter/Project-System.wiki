@@ -3,10 +3,10 @@ System apps are web apps that utilize the System API and some special organizati
 
 ***
 
-To start, lets make a folder called `my-system-app` (don't worry, we'll change the name later). We'll create a few files inside as well:\
-- index.html\
-- index.js\
-- index.css\
+To start, lets make a folder called `my-system-app` (don't worry, we'll change the name later). We'll create a few files inside as well:
+- index.html
+- index.js
+- index.css
 - manifest.json
 
 Great! Now let's get started on your app.
