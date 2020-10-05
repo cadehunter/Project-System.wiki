@@ -16,4 +16,4 @@
     }
 
 ### Related:
-- API.console.error()
+- [[API.console.error()]]
