@@ -12,4 +12,4 @@
     }
 
 ### Related:
-- API.console.log()
+- [[API.console.log()]]
