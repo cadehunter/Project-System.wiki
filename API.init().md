@@ -28,3 +28,6 @@ Either call `.then()` on the returned `Promise` immediately, and perform your UI
     });
 
 Due to the nature of promises and the `.then()` method, this setup also works.
+
+### Related:
+- [[API.appLifecycle.appContentReady()]]
