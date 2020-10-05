@@ -21,4 +21,4 @@ In your handler function, handle the parameter change the same way as you do the
     });
 
 ### Related:
-- API.appInfo.getAppLaunchParameters()
+- [[API.appInfo.getAppLaunchParameters()]]
