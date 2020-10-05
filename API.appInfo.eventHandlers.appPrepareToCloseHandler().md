@@ -13,4 +13,4 @@ However, if your app needs to save its progress or perform another action before
     }
 
 ### Related:
-- API.appLifecycle.appReadyToClose()
+- [[API.appLifecycle.appReadyToClose()]]
